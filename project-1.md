@@ -57,7 +57,7 @@ table 4:identified constrant
 Problem defination version 1.2:-
 Design a semi-automatic bottle capping machine,which is able to do accurate and hygienic capping processes, it should be portable and user friendly.Machine should be able to cap atleast two bottles(each 1 litre)per minute, budget to build should not exceeds rs.4000andit should work for 3 hours continously.
 
-1.5 Establish Funcyion
+1.5 Establish Function
 step1:Preapare a list of design function
 |Sl.no|function|
 |-----|--------|
