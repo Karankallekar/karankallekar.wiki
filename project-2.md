@@ -18,19 +18,28 @@
  
 2.2 Function tree 
 
-2.3 Function Clusering 
+
+2.3 Function Clusering  
+![](https://raw.githubusercontent.com/MadhuAsundi7/Engineering-Exploration/main/ft.png)
 
 2.4 Sub system identity
+1. bottle handling unit 
+2. cap hanling Unit 
+3.Interface unit
+4.Casing
  
 2.5 Establishing Means Morpholoy chart
- 
+  
+![](https://raw.githubusercontent.com/MadhuAsundi7/Engineering-Exploration/main/ftc.png)
 2.6 concept generation 
 
 2.6.1 concept 1
+![](https://raw.githubusercontent.com/MadhuAsundi7/Engineering-Exploration/main/c1.png)
 
 2.6.2 concept 2
-
+![](https://raw.githubusercontent.com/MadhuAsundi7/Engineering-Exploration/main/c2.png)
 2.6.3 concept 3
+https://raw.githubusercontent.com/MadhuAsundi7/Engineering-Exploration/main/c3.png
 
 2.6.4 concept 4  
-
+![](https://raw.githubusercontent.com/MadhuAsundi7/Engineering-Exploration/main/c9.png)
