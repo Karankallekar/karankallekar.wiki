@@ -35,7 +35,7 @@
 
 2.6.1 concept 1
 ![](https://raw.githubusercontent.com/MadhuAsundi7/Engineering-Exploration/main/c1.png)
-
+![](https://raw.githubusercontent.com/MadhuAsundi7/Engineering-Exploration/main/c9.png)
 2.6.2 concept 2
 ![](https://raw.githubusercontent.com/MadhuAsundi7/Engineering-Exploration/main/c2.png)
 2.6.3 concept 3
